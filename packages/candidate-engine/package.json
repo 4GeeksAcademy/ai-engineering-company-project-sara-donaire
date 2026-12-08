@@ -1,0 +1,17 @@
+{
+  "name": "@repo/candidate-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nexova candidate scoring and vacancy matching logic (Milestone 2)",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/demo.ts",
+    "test": "tsx --test src/tests.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.0"
+  }
+}
